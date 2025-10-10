@@ -13,5 +13,6 @@ public class ApplicationException extends RuntimeException {
 	public ApplicationException(String s) {
 		super(s);
 	}
+	
 	//CAMBIO DE PRUEBA
 }

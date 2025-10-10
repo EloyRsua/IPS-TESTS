@@ -129,5 +129,8 @@ public class CarrerasModel {
 		if (!condition)
 			throw new ApplicationException(message);
 	}
+	private void metodo() {
+		
+	}
 	
 }
